@@ -1,24 +1,22 @@
-﻿<!-- ========================================== -->
-<!-- 🚀 CABECERA ANIMADA - TEMA OSCURO CRIMSON  -->
+<!-- ========================================== -->
+<!-- HEADER PIXEL ART ANIMADO DARK CRIMSON     -->
 <!-- ========================================== -->
 <p align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0:0d0000,30:7B0000,70:C0392B,100:0d1117&height=230&section=header&text=¡Hola,%20soy%20Yahir%20Becerril!%20🔥&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=36" width="100%" />
+<img src="./header.svg" width="100%" alt="Yahir Becerril - Header" />
 </p>
 
 <!-- ========================================== -->
-<!-- ⌨️ MÁQUINA DE ESCRIBIR DINÁMICA           -->
+<!-- TYPING SVG                                -->
 <!-- ========================================== -->
 <p align="center">
 <a href="https://github.com/YahirBecerrilG">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=2800&pause=1000&color=E74C3C&center=true&vCenter=true&multiline=false&width=700&height=50&lines=%F0%9F%92%BB+Software+Developer+%26+Tech+Creator;%E2%9A%A1+Desarrollando+soluciones+digitales+e+innovadoras;%F0%9F%8E%B8+Coding+with+Rock+%26+Dark+Vibes;%F0%9F%9A%80+Siempre+aprendiendo%2C+siempre+creando" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=2800&pause=1000&color=E74C3C&center=true&vCenter=true&multiline=false&width=700&height=50&lines=%F0%9F%92%BB+Software+Developer+%26+Tech+Creator;%E2%9A%A1+Desarrollando+soluciones+digitales;%F0%9F%8E%B8+Coding+with+Rock+%26+Dark+Vibes;%F0%9F%9A%80+Siempre+aprendiendo%2C+siempre+creando" alt="Typing SVG" />
 </a>
 </p>
 
-<!-- ========================================== -->
-<!-- 📌 BADGES DE ESTADO                       -->
-<!-- ========================================== -->
+<!-- BADGES -->
 <p align="center">
-<img src="https://komarev.com/ghpvc/?username=YahirBecerrilG&label=%F0%9F%94%A5%20PROFILE%20VIEWS&color=C0392B&style=for-the-badge&logo=eye&logoColor=white" alt="Profile Views" />
+<img src="https://komarev.com/ghpvc/?username=YahirBecerrilG&label=%F0%9F%94%A5+PROFILE+VIEWS&color=C0392B&style=for-the-badge" alt="Profile Views" />
 &nbsp;
 <img src="https://img.shields.io/badge/STATUS-OPEN%20TO%20COLLABORATE-8B0000?style=for-the-badge&logo=codeforces&logoColor=white" alt="Status" />
 &nbsp;
@@ -29,10 +27,8 @@
 
 ---
 
-<!-- ========================================== -->
-<!-- 🎧 TARJETA SPOTIFY - DARK CRIMSON THEME   -->
-<!-- ========================================== -->
-### 🎧 \Now Playing on Spotify\ • Soundtrack de Código
+<!-- SPOTIFY CARD -->
+### 🎧 `Now Playing on Spotify` &bull; Soundtrack de Código
 
 <p align="center">
 <a href="https://open.spotify.com/track/2cGHpMbaiTBE8KYWk9LBOA" target="_blank">
@@ -42,7 +38,7 @@
 
 <p align="center">
 <a href="https://open.spotify.com/track/2cGHpMbaiTBE8KYWk9LBOA" target="_blank">
-<img src="https://img.shields.io/badge/Spotify-Rock%20Your%20Body%20•%20Black%20Eyed%20Peas-C0392B?style=for-the-badge&logo=spotify&logoColor=white" alt="Spotify Track" />
+<img src="https://img.shields.io/badge/Spotify-Rock%20Your%20Body%20%E2%80%A2%20Black%20Eyed%20Peas-C0392B?style=for-the-badge&logo=spotify&logoColor=white" alt="Spotify Track" />
 </a>
 </p>
 
@@ -50,33 +46,29 @@
 
 ---
 
-<!-- ========================================== -->
-<!-- ⚡ TERMINAL VIRTUAL DEL DESARROLLADOR     -->
-<!-- ========================================== -->
-### ⚡ \whoami.sh\ • Perfil del Desarrollador
+<!-- TERMINAL -->
+### ⚡ `whoami.sh` &bull; Perfil del Desarrollador
 
-\\\ash
+```bash
 yahir@developer-station:~$ cat profile.json
 {
   "desarrollador": "Yahir Becerril",
   "especialidad": "Software Developer & Creator",
-  "intereses": ["Desarrollo Web Fullstack", "Arquitectura Backend", "Automatización", "UI/UX Dinámico"],
-  "filosofia": "Convertir café y buena música en soluciones reales de alto impacto ☕✨",
-  "estado": "🔥 Construyendo proyectos innovadores"
+  "intereses": ["Desarrollo Web Fullstack", "Backend", "Automatizacion", "UI/UX"],
+  "filosofia": "Convertir cafe y buena musica en soluciones de alto impacto",
+  "estado": "Construyendo proyectos innovadores"
 }
-\\\
+```
 
 <br>
 
 ---
 
-<!-- ========================================== -->
-<!-- 🛠️ ARSENAL TECNOLÓGICO                   -->
-<!-- ========================================== -->
-### 🛠️ Arsenal Tecnológico & Herramientas
+<!-- TECNOLOGIAS -->
+### 🛠️ Arsenal Tecnológico &amp; Herramientas
 
 <p align="center">
-<i>Librerías, frameworks, lenguajes y herramientas que utilizo en mis desarrollos:</i>
+<i>Librerías, frameworks, lenguajes y herramientas que utilizo:</i>
 </p>
 
 <p align="center">
@@ -89,10 +81,8 @@ yahir@developer-station:~$ cat profile.json
 
 ---
 
-<!-- ========================================== -->
-<!-- 📈 GRÁFICA DE ACTIVIDAD & RITMO DE CÓDIGO -->
-<!-- ========================================== -->
-### 📈 Gráfica de Actividad & Ritmo de Commits
+<!-- ACTIVITY GRAPH -->
+### 📈 Gráfica de Actividad &amp; Ritmo de Commits
 
 <p align="center">
 <a href="https://github.com/YahirBecerrilG">
@@ -104,13 +94,11 @@ yahir@developer-station:~$ cat profile.json
 
 ---
 
-<!-- ========================================== -->
-<!-- 📊 ESTADÍSTICAS & MÉTRICAS DE GITHUB      -->
-<!-- ========================================== -->
-### 📊 Estadísticas & Métricas de GitHub
+<!-- STATS -->
+### 📊 Estadísticas &amp; Métricas de GitHub
 
 <p align="center">
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=YahirBecerrilG&show_icons=true&theme=radical&include_all_commits=true&count_private=true&hide_border=false&border_color=C0392B&bg_color=0d0000&title_color=E74C3C&icon_color=C0392B&text_color=FFDADA" alt="Yahir's GitHub Stats" />
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=YahirBecerrilG&show_icons=true&theme=radical&include_all_commits=true&count_private=true&hide_border=false&border_color=C0392B&bg_color=0d0000&title_color=E74C3C&icon_color=C0392B&text_color=FFDADA" alt="GitHub Stats" />
 &nbsp;
 <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YahirBecerrilG&layout=compact&langs_count=6&theme=radical&hide_border=false&border_color=C0392B&bg_color=0d0000&title_color=E74C3C&text_color=FFDADA" alt="Top Languages" />
 </p>
@@ -123,9 +111,7 @@ yahir@developer-station:~$ cat profile.json
 
 ---
 
-<!-- ========================================== -->
-<!-- 💬 CITA DINÁMICA DE PROGRAMACIÓN         -->
-<!-- ========================================== -->
+<!-- QUOTE -->
 <p align="center">
 <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" alt="Developer Quote" />
 </p>
@@ -134,9 +120,7 @@ yahir@developer-station:~$ cat profile.json
 
 ---
 
-<!-- ========================================== -->
-<!-- 📬 REDES SOCIALES Y CONTACTO             -->
-<!-- ========================================== -->
+<!-- CONTACTO -->
 ### 📬 ¡Conectemos y creemos algo increíble!
 
 <p align="center">
@@ -159,14 +143,7 @@ yahir@developer-station:~$ cat profile.json
 
 <br>
 
-<!-- ========================================== -->
-<!-- 🌊 FOOTER CON ONDA INVERTIDA              -->
-<!-- ========================================== -->
+<!-- FOOTER PIXEL ART ANIMADO -->
 <p align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0:0d1117,35:7B0000,70:C0392B,100:E74C3C&height=130&section=footer" width="100%" />
-</p>
-
-<p align="center">
-<b>🔥 <i>"El código bien hecho se siente como una buena canción: fluye con naturalidad."</i> 🔥</b><br>
-<sub>✨ Creado con pasión, ritmo y código por <b>Yahir Becerril</b> ✨</sub>
+<img src="./footer.svg" width="100%" alt="Footer" />
 </p>

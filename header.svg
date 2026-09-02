@@ -1,0 +1,237 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="220" viewBox="0 0 900 220">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%"   stop-color="#000000"/>
+      <stop offset="40%"  stop-color="#0d0000"/>
+      <stop offset="80%"  stop-color="#1a0000"/>
+      <stop offset="100%" stop-color="#0d0000"/>
+    </linearGradient>
+    <filter id="redglow">
+      <feGaussianBlur stdDeviation="2" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="softglow">
+      <feGaussianBlur stdDeviation="5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <style>
+      @keyframes scanline { 0%{transform:translateY(-220px)} 100%{transform:translateY(440px)} }
+      .scanline { animation: scanline 4s linear infinite; opacity:0.03; }
+
+      @keyframes fall1 { 0%{opacity:0;transform:translateY(-30px)} 15%{opacity:0.9} 85%{opacity:0.9} 100%{opacity:0;transform:translateY(250px)} }
+      @keyframes fall2 { 0%{opacity:0;transform:translateY(-30px)} 20%{opacity:0.7} 80%{opacity:0.7} 100%{opacity:0;transform:translateY(250px)} }
+      @keyframes fall3 { 0%{opacity:0;transform:translateY(-30px)} 10%{opacity:1}   90%{opacity:1}   100%{opacity:0;transform:translateY(250px)} }
+
+      .r1  { animation: fall1 2.8s  0.0s  linear infinite; }
+      .r2  { animation: fall2 3.2s  0.5s  linear infinite; }
+      .r3  { animation: fall3 2.5s  1.0s  linear infinite; }
+      .r4  { animation: fall1 3.6s  0.3s  linear infinite; }
+      .r5  { animation: fall2 2.9s  1.5s  linear infinite; }
+      .r6  { animation: fall3 3.1s  0.8s  linear infinite; }
+      .r7  { animation: fall1 2.7s  2.0s  linear infinite; }
+      .r8  { animation: fall2 3.4s  0.2s  linear infinite; }
+      .r9  { animation: fall3 2.6s  1.2s  linear infinite; }
+      .r10 { animation: fall1 3.0s  1.8s  linear infinite; }
+      .r11 { animation: fall2 2.4s  0.7s  linear infinite; }
+      .r12 { animation: fall3 3.3s  2.3s  linear infinite; }
+
+      @keyframes floatA { 0%,100%{transform:translateY(0px)} 50%{transform:translateY(-8px)} }
+      @keyframes floatB { 0%,100%{transform:translateY(0px)} 50%{transform:translateY(-6px)} }
+      @keyframes floatC { 0%,100%{transform:translateY(0px)} 50%{transform:translateY(-10px)} }
+      .fa { animation: floatA 4s ease-in-out infinite; }
+      .fb { animation: floatB 5s 1s ease-in-out infinite; }
+      .fc { animation: floatC 3.5s 0.5s ease-in-out infinite; }
+
+      @keyframes blink { 0%,49%{opacity:1} 50%,100%{opacity:0} }
+      .cursor { animation: blink 0.9s step-end infinite; }
+
+      @keyframes walk { 0%,100%{transform:translateX(0)} 50%{transform:translateX(4px)} }
+      .pchar { animation: walk 0.6s steps(2) infinite; }
+
+      @keyframes titleglow {
+        0%,100%{filter:drop-shadow(0 0 6px #C0392B)}
+        50%{filter:drop-shadow(0 0 20px #E74C3C)}
+      }
+      .title-group { animation: titleglow 2.5s ease-in-out infinite; }
+
+      @keyframes barpulse { 0%,100%{opacity:0.6} 50%{opacity:1} }
+      .bbar { animation: barpulse 2s ease-in-out infinite; }
+
+      @keyframes codeFade { 0%,100%{opacity:0.15} 50%{opacity:0.5} }
+      .cs1 { animation: codeFade 3.0s 0.0s ease-in-out infinite; }
+      .cs2 { animation: codeFade 4.0s 1.0s ease-in-out infinite; }
+      .cs3 { animation: codeFade 3.5s 0.5s ease-in-out infinite; }
+      .cs4 { animation: codeFade 2.8s 1.5s ease-in-out infinite; }
+      .cs5 { animation: codeFade 3.8s 0.8s ease-in-out infinite; }
+
+      text { font-family: 'Courier New', monospace; }
+    </style>
+  </defs>
+
+  <!-- BG -->
+  <rect width="900" height="220" fill="url(#bg)"/>
+
+  <!-- SCANLINE -->
+  <rect class="scanline" width="900" height="3" fill="#FF2222" y="0"/>
+
+  <!-- PIXEL GRID (faint) -->
+  <g opacity="0.055" stroke="#C0392B" stroke-width="0.5">
+    <line x1="20"  y1="0" x2="20"  y2="220"/>
+    <line x1="40"  y1="0" x2="40"  y2="220"/>
+    <line x1="60"  y1="0" x2="60"  y2="220"/>
+    <line x1="80"  y1="0" x2="80"  y2="220"/>
+    <line x1="100" y1="0" x2="100" y2="220"/>
+    <line x1="120" y1="0" x2="120" y2="220"/>
+    <line x1="140" y1="0" x2="140" y2="220"/>
+    <line x1="160" y1="0" x2="160" y2="220"/>
+    <line x1="180" y1="0" x2="180" y2="220"/>
+    <line x1="200" y1="0" x2="200" y2="220"/>
+    <line x1="700" y1="0" x2="700" y2="220"/>
+    <line x1="720" y1="0" x2="720" y2="220"/>
+    <line x1="740" y1="0" x2="740" y2="220"/>
+    <line x1="760" y1="0" x2="760" y2="220"/>
+    <line x1="780" y1="0" x2="780" y2="220"/>
+    <line x1="800" y1="0" x2="800" y2="220"/>
+    <line x1="820" y1="0" x2="820" y2="220"/>
+    <line x1="840" y1="0" x2="840" y2="220"/>
+    <line x1="860" y1="0" x2="860" y2="220"/>
+    <line x1="880" y1="0" x2="880" y2="220"/>
+    <line x1="0" y1="20"  x2="900" y2="20"/>
+    <line x1="0" y1="40"  x2="900" y2="40"/>
+    <line x1="0" y1="60"  x2="900" y2="60"/>
+    <line x1="0" y1="80"  x2="900" y2="80"/>
+    <line x1="0" y1="100" x2="900" y2="100"/>
+    <line x1="0" y1="120" x2="900" y2="120"/>
+    <line x1="0" y1="140" x2="900" y2="140"/>
+    <line x1="0" y1="160" x2="900" y2="160"/>
+    <line x1="0" y1="180" x2="900" y2="180"/>
+    <line x1="0" y1="200" x2="900" y2="200"/>
+  </g>
+
+  <!-- MATRIX RAIN LEFT -->
+  <g font-size="10" fill="#8B0000" filter="url(#redglow)">
+    <text x="15"  y="0" class="r1">1</text>
+    <text x="35"  y="0" class="r2">/</text>
+    <text x="55"  y="0" class="r3">{</text>
+    <text x="75"  y="0" class="r4">0</text>
+    <text x="95"  y="0" class="r5">;</text>
+    <text x="115" y="0" class="r6">}</text>
+    <text x="135" y="0" class="r7">*</text>
+    <text x="155" y="0" class="r8">1</text>
+    <text x="175" y="0" class="r9">!</text>
+    <text x="195" y="0" class="r10">#</text>
+  </g>
+
+  <!-- MATRIX RAIN RIGHT -->
+  <g font-size="10" fill="#8B0000" filter="url(#redglow)">
+    <text x="705" y="0" class="r4">0</text>
+    <text x="725" y="0" class="r7">{</text>
+    <text x="745" y="0" class="r2">/</text>
+    <text x="765" y="0" class="r9">!</text>
+    <text x="785" y="0" class="r1">1</text>
+    <text x="805" y="0" class="r5">;</text>
+    <text x="825" y="0" class="r3">}</text>
+    <text x="845" y="0" class="r11">*</text>
+    <text x="865" y="0" class="r12">#</text>
+    <text x="885" y="0" class="r6">0</text>
+  </g>
+
+  <!-- CODE SNIPPETS LEFT -->
+  <g font-size="9" fill="#C0392B" filter="url(#redglow)">
+    <text x="18" y="52"  class="fa cs1">const dev = () =&gt; {}</text>
+    <text x="18" y="76"  class="fb cs2">import * as life</text>
+    <text x="18" y="100" class="fc cs3">while(alive) code();</text>
+    <text x="18" y="128" class="fa cs4">&lt;Yahir /&gt;</text>
+    <text x="18" y="155" class="fb cs5">git push origin</text>
+    <text x="18" y="180" class="fc cs1">npm run build</text>
+  </g>
+
+  <!-- CODE SNIPPETS RIGHT -->
+  <g font-size="9" fill="#C0392B" filter="url(#redglow)">
+    <text x="710" y="52"  class="fb cs3">async/await ...</text>
+    <text x="710" y="76"  class="fa cs2">SELECT * FROM</text>
+    <text x="710" y="100" class="fc cs4">docker run -d</text>
+    <text x="710" y="128" class="fb cs5">fn main() {}</text>
+    <text x="710" y="155" class="fa cs1">class Dev: pass</text>
+    <text x="710" y="180" class="fc cs2">#!/usr/bin/env</text>
+  </g>
+
+  <!-- PIXEL MONITOR (left deco) -->
+  <g transform="translate(225,62)" opacity="0.75">
+    <rect x="0"  y="0"  width="52" height="38" rx="3" fill="#1a0000" stroke="#C0392B" stroke-width="1.5"/>
+    <rect x="3"  y="3"  width="46" height="30" fill="#080000"/>
+    <rect x="6"  y="8"  width="28" height="2" fill="#E74C3C" opacity="0.9"/>
+    <rect x="6"  y="13" width="20" height="2" fill="#8B0000"/>
+    <rect x="6"  y="18" width="35" height="2" fill="#C0392B" opacity="0.7"/>
+    <rect x="6"  y="23" width="14" height="2" fill="#8B0000"/>
+    <rect x="6"  y="28" width="24" height="2" fill="#E74C3C" opacity="0.5"/>
+    <rect x="21" y="23" width="6"  height="2" fill="#FF6B6B" class="cursor"/>
+    <rect x="22" y="38" width="8"  height="6" fill="#3d0000"/>
+    <rect x="16" y="44" width="20" height="3" rx="1" fill="#3d0000"/>
+  </g>
+
+  <!-- PIXEL PERSON (right deco) -->
+  <g transform="translate(628,95)" opacity="0.85" class="pchar">
+    <rect x="8"  y="0"  width="12" height="10" fill="#E74C3C"/>
+    <rect x="10" y="3"  width="2"  height="2"  fill="#080000"/>
+    <rect x="16" y="3"  width="2"  height="2"  fill="#080000"/>
+    <rect x="6"  y="10" width="16" height="14" fill="#8B0000"/>
+    <rect x="18" y="14" width="14" height="10" fill="#1a0000" stroke="#C0392B" stroke-width="1"/>
+    <rect x="19" y="15" width="12" height="8"  fill="#080000"/>
+    <rect x="20" y="17" width="7"  height="1"  fill="#E74C3C"/>
+    <rect x="20" y="19" width="5"  height="1"  fill="#C0392B" opacity="0.7"/>
+    <rect x="20" y="21" width="9"  height="1"  fill="#E74C3C" opacity="0.5"/>
+    <rect x="8"  y="24" width="5"  height="10" fill="#3d0000"/>
+    <rect x="15" y="24" width="5"  height="10" fill="#3d0000"/>
+    <rect x="6"  y="33" width="7"  height="3"  fill="#1a0000"/>
+    <rect x="14" y="33" width="7"  height="3"  fill="#1a0000"/>
+  </g>
+
+  <!-- MAIN TITLE -->
+  <g class="title-group" filter="url(#softglow)">
+    <text x="450" y="102" text-anchor="middle"
+          font-family="'Courier New',monospace" font-size="44" font-weight="900"
+          fill="#FFFFFF" letter-spacing="4">YAHIR BECERRIL</text>
+  </g>
+
+  <!-- SUBTITLE -->
+  <text x="450" y="132" text-anchor="middle"
+        font-family="'Courier New',monospace" font-size="14"
+        fill="#C0392B" letter-spacing="5" opacity="0.9">SOFTWARE DEVELOPER &amp; TECH CREATOR</text>
+
+  <!-- BLINK CURSOR -->
+  <rect x="702" y="118" width="9" height="15" fill="#E74C3C" class="cursor" opacity="0.85"/>
+
+  <!-- ICON ROW -->
+  <g transform="translate(355,152)" fill="#8B0000" opacity="0.75" font-family="'Courier New',monospace" font-size="13">
+    <text x="0"   y="0">&lt;/&gt;</text>
+    <text x="44"  y="0">{ }</text>
+    <text x="88"  y="0">#!</text>
+    <text x="130" y="0">fn()</text>
+    <text x="172" y="0">[ ]</text>
+    <text x="212" y="0">==</text>
+  </g>
+
+  <!-- BOTTOM BAR -->
+  <g class="bbar">
+    <rect x="0" y="213" width="900" height="4" fill="#C0392B" opacity="0.8"/>
+    <rect x="4"   y="211" width="4" height="4" fill="#E74C3C"/>
+    <rect x="16"  y="211" width="4" height="4" fill="#E74C3C"/>
+    <rect x="28"  y="211" width="4" height="4" fill="#E74C3C"/>
+    <rect x="868" y="211" width="4" height="4" fill="#E74C3C"/>
+    <rect x="880" y="211" width="4" height="4" fill="#E74C3C"/>
+    <rect x="892" y="211" width="4" height="4" fill="#E74C3C"/>
+  </g>
+
+  <!-- CORNER PIXELS -->
+  <g fill="#C0392B" opacity="0.65">
+    <rect x="0"   y="0"   width="4" height="4"/>
+    <rect x="4"   y="0"   width="4" height="4" opacity="0.4"/>
+    <rect x="0"   y="4"   width="4" height="4" opacity="0.4"/>
+    <rect x="892" y="0"   width="4" height="4"/>
+    <rect x="888" y="0"   width="4" height="4" opacity="0.4"/>
+    <rect x="892" y="4"   width="4" height="4" opacity="0.4"/>
+    <rect x="0"   y="216" width="4" height="4"/>
+    <rect x="892" y="216" width="4" height="4"/>
+  </g>
+</svg>

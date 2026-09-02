@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="130" viewBox="0 0 900 130">
+  <defs>
+    <linearGradient id="fg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%"   stop-color="#0d0000"/>
+      <stop offset="50%"  stop-color="#1a0000"/>
+      <stop offset="100%" stop-color="#000000"/>
+    </linearGradient>
+    <filter id="rglow2">
+      <feGaussianBlur stdDeviation="2" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <style>
+      @keyframes scanlineF { 0%{transform:translateY(-130px)} 100%{transform:translateY(260px)} }
+      .sf { animation: scanlineF 5s linear infinite; opacity:0.03; }
+
+      @keyframes riseF1 { 0%{opacity:0;transform:translateY(30px)} 20%{opacity:0.8} 80%{opacity:0.8} 100%{opacity:0;transform:translateY(-150px)} }
+      @keyframes riseF2 { 0%{opacity:0;transform:translateY(30px)} 25%{opacity:0.6} 75%{opacity:0.6} 100%{opacity:0;transform:translateY(-150px)} }
+      .rf1  { animation: riseF1 3.0s 0.0s linear infinite; }
+      .rf2  { animation: riseF2 3.5s 0.7s linear infinite; }
+      .rf3  { animation: riseF1 2.8s 1.3s linear infinite; }
+      .rf4  { animation: riseF2 3.2s 0.4s linear infinite; }
+      .rf5  { animation: riseF1 3.7s 1.8s linear infinite; }
+      .rf6  { animation: riseF2 2.6s 0.9s linear infinite; }
+      .rf7  { animation: riseF1 3.4s 2.1s linear infinite; }
+      .rf8  { animation: riseF2 3.1s 0.2s linear infinite; }
+      .rf9  { animation: riseF1 2.9s 1.5s linear infinite; }
+      .rf10 { animation: riseF2 3.3s 2.5s linear infinite; }
+
+      @keyframes pulse2 { 0%,100%{opacity:0.5} 50%{opacity:1} }
+      .tp { animation: pulse2 2s ease-in-out infinite; }
+
+      @keyframes glitch { 0%,100%{transform:translateX(0)} 48%{transform:translateX(0)} 50%{transform:translateX(-3px)} 52%{transform:translateX(2px)} 54%{transform:translateX(0)} }
+      .glitch-text { animation: glitch 5s ease-in-out infinite; }
+
+      text { font-family: 'Courier New', monospace; }
+    </style>
+  </defs>
+
+  <rect width="900" height="130" fill="url(#fg)"/>
+
+  <!-- Scanline -->
+  <rect class="sf" width="900" height="3" fill="#FF2222" y="0"/>
+
+  <!-- PIXEL GRID TOP (faint) -->
+  <g opacity="0.05" stroke="#C0392B" stroke-width="0.5">
+    <line x1="0" y1="0"  x2="900" y2="0"/>
+    <line x1="0" y1="20" x2="900" y2="20"/>
+    <line x1="0" y1="40" x2="900" y2="40"/>
+    <line x1="0" y1="60" x2="900" y2="60"/>
+    <line x1="0" y1="80" x2="900" y2="80"/>
+  </g>
+
+  <!-- RISING CHARS (floats upward from bottom) -->
+  <g font-size="9" fill="#7B0000" filter="url(#rglow2)">
+    <text x="30"  y="130" class="rf1">01</text>
+    <text x="80"  y="130" class="rf2">fn</text>
+    <text x="130" y="130" class="rf3">{}</text>
+    <text x="200" y="130" class="rf4">==</text>
+    <text x="260" y="130" class="rf5">&gt;&gt;</text>
+    <text x="640" y="130" class="rf6">++</text>
+    <text x="700" y="130" class="rf7">{}</text>
+    <text x="760" y="130" class="rf8">fn</text>
+    <text x="810" y="130" class="rf9">01</text>
+    <text x="860" y="130" class="rf10">##</text>
+  </g>
+
+  <!-- TOP BORDER PIXEL BAR -->
+  <g class="tp">
+    <rect x="0" y="0" width="900" height="3" fill="#C0392B" opacity="0.7"/>
+    <rect x="4"   y="1" width="4" height="4" fill="#E74C3C"/>
+    <rect x="16"  y="1" width="4" height="4" fill="#E74C3C"/>
+    <rect x="868" y="1" width="4" height="4" fill="#E74C3C"/>
+    <rect x="880" y="1" width="4" height="4" fill="#E74C3C"/>
+  </g>
+
+  <!-- HORIZONTAL CIRCUIT LINES -->
+  <g stroke="#C0392B" stroke-width="1" opacity="0.2">
+    <polyline points="0,30 100,30 120,50 200,50"/>
+    <polyline points="900,30 800,30 780,50 700,50"/>
+    <circle cx="120" cy="50" r="3" fill="#C0392B" opacity="0.5"/>
+    <circle cx="780" cy="50" r="3" fill="#C0392B" opacity="0.5"/>
+  </g>
+
+  <!-- MAIN FOOTER TEXT -->
+  <g class="glitch-text" filter="url(#rglow2)">
+    <text x="450" y="58" text-anchor="middle"
+          font-family="'Courier New',monospace" font-size="15" font-weight="700"
+          fill="#E74C3C" letter-spacing="2">
+      // El codigo bien hecho fluye como una buena cancion
+    </text>
+  </g>
+
+  <text x="450" y="82" text-anchor="middle"
+        font-family="'Courier New',monospace" font-size="11"
+        fill="#8B0000" letter-spacing="3" opacity="0.8">
+    &#x2665; Creado con pasion, ritmo y codigo por Yahir Becerril &#x2665;
+  </text>
+
+  <!-- SMALL PIXEL DECO -->
+  <g fill="#C0392B" opacity="0.4" font-family="'Courier New',monospace" font-size="9">
+    <text x="30"  y="100">&lt;/&gt;</text>
+    <text x="60"  y="100">{ }</text>
+    <text x="90"  y="100">fn()</text>
+    <text x="760" y="100">#!</text>
+    <text x="790" y="100">[ ]</text>
+    <text x="820" y="100">==</text>
+  </g>
+
+  <!-- PROGRESS / DECORATIVE BAR -->
+  <rect x="200" y="108" width="500" height="2" fill="#1a0000"/>
+  <rect x="200" y="108" width="500" height="2" fill="url(#fg)" opacity="0"/>
+  <rect x="200" y="108" width="220" height="2" fill="#C0392B" opacity="0.6"/>
+  <circle cx="420" cy="109" r="3" fill="#E74C3C" opacity="0.7"/>
+
+  <!-- CORNER PIXELS BOTTOM -->
+  <g fill="#C0392B" opacity="0.6">
+    <rect x="0"   y="126" width="4" height="4"/>
+    <rect x="4"   y="126" width="4" height="4" opacity="0.4"/>
+    <rect x="892" y="126" width="4" height="4"/>
+    <rect x="888" y="126" width="4" height="4" opacity="0.4"/>
+  </g>
+</svg>
