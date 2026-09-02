@@ -12,6 +12,16 @@
       <stop offset="75%"  stop-color="#350909"/>
       <stop offset="100%" stop-color="#060000"/>
     </radialGradient>
+    <!-- Elephunk cover gradient: deep purple-blue like original -->
+    <linearGradient id="elephunk-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%"   stop-color="#1A0030"/>
+      <stop offset="50%"  stop-color="#2D0060"/>
+      <stop offset="100%" stop-color="#0D0020"/>
+    </linearGradient>
+    <radialGradient id="elephunk-glow" cx="50%" cy="55%" r="45%">
+      <stop offset="0%"   stop-color="#5B2D8E" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#1A0030" stop-opacity="0"/>
+    </radialGradient>
     <linearGradient id="prog-grad" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%"   stop-color="#C0392B"/>
       <stop offset="100%" stop-color="#E74C3C"/>
@@ -20,17 +30,19 @@
       <rect x="27" y="39" width="96" height="96" rx="8"/>
     </clipPath>
     <filter id="album-glow">
-      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#C0392B" flood-opacity="0.5"/>
+      <feDropShadow dx="0" dy="3" stdDeviation="6" flood-color="#C0392B" flood-opacity="0.5"/>
+    </filter>
+    <filter id="eleph-glow">
+      <feGaussianBlur stdDeviation="1.5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
     </filter>
     <style>
       .track-title  { font-family: Segoe UI, sans-serif; font-size: 15px; font-weight: 700; fill: #FFFFFF; }
       .track-artist { font-family: Segoe UI, sans-serif; font-size: 12px; font-weight: 500; fill: #B2707A; }
       .ptime        { font-family: monospace; font-size: 11px; fill: #7B3A44; }
       .stxt         { font-family: Segoe UI, sans-serif; font-size: 11px; font-weight: 700; letter-spacing: 1px; fill: #E74C3C; }
-
       @keyframes spin  { from{transform:rotate(0deg)} to{transform:rotate(360deg)} }
       .vinyl { transform-origin: 75px 87px; animation: spin 6s linear infinite; }
-
       @keyframes eq1 { 0%,100%{height:6px;y:14px} 50%{height:18px;y:2px} }
       @keyframes eq2 { 0%,100%{height:18px;y:2px} 50%{height:8px;y:12px} }
       @keyframes eq3 { 0%,100%{height:10px;y:10px} 50%{height:20px;y:0px} }
@@ -39,21 +51,21 @@
       .b2 { animation: eq2 0.7s ease-in-out infinite; }
       .b3 { animation: eq3 0.9s ease-in-out infinite; }
       .b4 { animation: eq4 0.6s ease-in-out infinite; }
-
       @keyframes prog { 0%{width:40px} 50%{width:180px} 100%{width:260px} }
       .pfill { animation: prog 20s linear infinite; }
-
       @keyframes bp { 0%,100%{stroke-opacity:0.35} 50%{stroke-opacity:0.75} }
       .cborder { animation: bp 3s ease-in-out infinite; }
+      @keyframes earwig { 0%,100%{transform:translateY(0)} 50%{transform:translateY(-1px)} }
+      .ear { animation: earwig 1.2s ease-in-out infinite; }
     </style>
   </defs>
 
-  <!-- Background -->
+  <!-- Card Background -->
   <rect width="500" height="175" rx="16" fill="url(#bg-grad)" stroke="#3d0f0f" stroke-width="1.5"/>
   <rect x="0.75" y="0.75" width="498.5" height="173.5" rx="15.25" fill="none"
         stroke="#C0392B" stroke-opacity="0.4" stroke-width="1.5" class="cborder"/>
 
-  <!-- VINYL (behind album art, partially visible) -->
+  <!-- VINYL (rotating, partially visible behind cover) -->
   <g class="vinyl">
     <circle cx="75" cy="87" r="54" fill="url(#vinyl-grad)" stroke="#3a0a0a" stroke-width="1"/>
     <circle cx="75" cy="87" r="46" fill="none" stroke="#2a0505" stroke-width="0.8" stroke-dasharray="8 3"/>
@@ -63,21 +75,56 @@
     <circle cx="75" cy="87" r="6"  fill="#0d0000"/>
   </g>
 
-  <!-- ALBUM COVER (real Elephunk art via external image) -->
+  <!-- ALBUM COVER - Elephunk estilo pixel art SVG -->
   <g filter="url(#album-glow)">
+    <!-- Cover border -->
     <rect x="25" y="37" width="100" height="100" rx="10" fill="#1a0505" stroke="#3d0f0f"/>
-    <!-- Fallback gradient background -->
-    <rect x="27" y="39" width="96" height="96" rx="8" fill="#3B0000"/>
-    <!-- Album art image -->
-    <image href="https://upload.wikimedia.org/wikipedia/en/3/34/Elephunk.jpg"
-           x="27" y="39" width="96" height="96" clip-path="url(#album-clip)"
-           preserveAspectRatio="xMidYMid slice"/>
-    <!-- Subtle red overlay tint -->
+    <!-- Purple-blue BEP background (like the real Elephunk cover) -->
+    <rect x="27" y="39" width="96" height="96" rx="8" fill="url(#elephunk-bg)"/>
+    <!-- Glow effect on cover -->
+    <rect x="27" y="39" width="96" height="96" rx="8" fill="url(#elephunk-glow)"/>
+
+    <!-- PIXEL ART ELEPHANT (simplified Elephunk style) -->
+    <g transform="translate(75,87)" filter="url(#eleph-glow)">
+      <!-- EARS (wiggling) -->
+      <g class="ear">
+        <ellipse cx="-22" cy="-8" rx="10" ry="14" fill="#7B3FC0" opacity="0.9"/>
+        <ellipse cx="-22" cy="-8" rx="7"  ry="10" fill="#9B4FE0" opacity="0.7"/>
+        <ellipse cx="22"  cy="-8" rx="10" ry="14" fill="#7B3FC0" opacity="0.9"/>
+        <ellipse cx="22"  cy="-8" rx="7"  ry="10" fill="#9B4FE0" opacity="0.7"/>
+      </g>
+      <!-- HEAD -->
+      <ellipse cx="0" cy="-10" rx="18" ry="16" fill="#8B45D0"/>
+      <!-- BODY -->
+      <ellipse cx="0" cy="12"  rx="20" ry="18" fill="#7B3FC0"/>
+      <!-- SUNGLASSES (like original cover has sunglasses) -->
+      <rect x="-14" y="-16" width="10" height="6" rx="2" fill="#1A0030" stroke="#FFD700" stroke-width="0.8"/>
+      <rect x="4"   y="-16" width="10" height="6" rx="2" fill="#1A0030" stroke="#FFD700" stroke-width="0.8"/>
+      <line x1="-4" y1="-13" x2="4" y2="-13" stroke="#FFD700" stroke-width="0.8"/>
+      <!-- TRUNK -->
+      <path d="M-4,0 Q-16,12 -10,24 Q-8,28 -4,24" fill="none" stroke="#8B45D0" stroke-width="5" stroke-linecap="round"/>
+      <!-- LEGS -->
+      <rect x="-16" y="26" width="10" height="14" rx="4" fill="#7B3FC0"/>
+      <rect x="6"   y="26" width="10" height="14" rx="4" fill="#7B3FC0"/>
+      <!-- FEET -->
+      <ellipse cx="-11" cy="40" rx="6" ry="3" fill="#5E2E9C"/>
+      <ellipse cx="11"  cy="40" rx="6" ry="3" fill="#5E2E9C"/>
+      <!-- BEP chain/bling -->
+      <circle cx="0" cy="5" r="4" fill="#FFD700" opacity="0.85"/>
+      <text x="0" y="8" text-anchor="middle" font-family="monospace" font-size="4" font-weight="900" fill="#1A0030">BEP</text>
+    </g>
+
+    <!-- ELEPHUNK text at bottom of cover -->
+    <text x="75" y="128" text-anchor="middle"
+          font-family="'Arial Black', monospace" font-size="6" font-weight="900"
+          fill="#FFD700" opacity="0.9" letter-spacing="1">ELEPHUNK</text>
+
+    <!-- Red tint overlay (maintains crimson theme) -->
     <rect x="27" y="39" width="96" height="96" rx="8"
-          fill="#C0392B" opacity="0.12" clip-path="url(#album-clip)"/>
+          fill="#C0392B" opacity="0.08" clip-path="url(#album-clip)"/>
   </g>
 
-  <!-- HEADER: Spotify logo + status + EQ -->
+  <!-- HEADER: Spotify + status + EQ -->
   <g transform="translate(150, 32)">
     <path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.36-2.101-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.721 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z"
           fill="#E74C3C" transform="scale(0.85)"/>
@@ -96,7 +143,7 @@
     <text x="0" y="20" class="track-artist">Black Eyed Peas &#x2022; Elephunk (2003)</text>
   </g>
 
-  <!-- CONTROLS + PROGRESS -->
+  <!-- CONTROLS + PROGRESS BAR -->
   <g transform="translate(150, 115)">
     <rect x="0" y="6" width="280" height="5" rx="2.5" fill="#3d0a0a"/>
     <rect x="0" y="6" width="165" height="5" rx="2.5" fill="url(#prog-grad)" class="pfill"/>

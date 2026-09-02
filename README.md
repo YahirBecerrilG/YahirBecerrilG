@@ -1,13 +1,9 @@
-<!-- ========================================== -->
-<!-- HEADER PIXEL ART ANIMADO DARK CRIMSON     -->
-<!-- ========================================== -->
+<!-- HEADER PIXEL ART ANIMADO DARK CRIMSON -->
 <p align="center">
 <img src="./header.svg" width="100%" alt="Yahir Becerril - Header" />
 </p>
 
-<!-- ========================================== -->
-<!-- TYPING SVG                                -->
-<!-- ========================================== -->
+<!-- TYPING SVG -->
 <p align="center">
 <a href="https://github.com/YahirBecerrilG">
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=2800&pause=1000&color=E74C3C&center=true&vCenter=true&multiline=false&width=700&height=50&lines=%F0%9F%92%BB+Software+Developer+%26+Tech+Creator;%E2%9A%A1+Desarrollando+soluciones+digitales;%F0%9F%8E%B8+Coding+with+Rock+%26+Dark+Vibes;%F0%9F%9A%80+Siempre+aprendiendo%2C+siempre+creando" alt="Typing SVG" />
@@ -81,12 +77,12 @@ yahir@developer-station:~$ cat profile.json
 
 ---
 
-<!-- ACTIVITY GRAPH -->
+<!-- ACTIVITY GRAPH - usando endpoint correcto con tema compatible -->
 ### 📈 Gráfica de Actividad &amp; Ritmo de Commits
 
 <p align="center">
 <a href="https://github.com/YahirBecerrilG">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=YahirBecerrilG&theme=tokyo-night&bg_color=0d0000&color=E74C3C&line=C0392B&point=FF6B6B&area_color=7B0000&area=true&hide_border=false&border_color=C0392B" width="100%" alt="Activity Graph" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=YahirBecerrilG&theme=github-compact&bg_color=0d0000&color=E74C3C&line=C0392B&point=FF6B6B&area=true&area_color=7B0000&hide_border=false&border_color=C0392B" width="100%" alt="Activity Graph" />
 </a>
 </p>
 
@@ -94,17 +90,22 @@ yahir@developer-station:~$ cat profile.json
 
 ---
 
-<!-- STATS -->
+<!-- STATS - usando github-readme-stats oficial con cache + hide_border -->
 ### 📊 Estadísticas &amp; Métricas de GitHub
 
 <p align="center">
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=YahirBecerrilG&show_icons=true&theme=radical&include_all_commits=true&count_private=true&hide_border=false&border_color=C0392B&bg_color=0d0000&title_color=E74C3C&icon_color=C0392B&text_color=FFDADA" alt="GitHub Stats" />
+<img height="180em"
+  src="https://github-readme-stats.vercel.app/api?username=YahirBecerrilG&show_icons=true&theme=radical&include_all_commits=true&count_private=true&hide_border=false&border_color=C0392B&bg_color=0d0000&title_color=E74C3C&icon_color=C0392B&text_color=FFDADA&cache_seconds=1800"
+  alt="GitHub Stats" />
 &nbsp;
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YahirBecerrilG&layout=compact&langs_count=6&theme=radical&hide_border=false&border_color=C0392B&bg_color=0d0000&title_color=E74C3C&text_color=FFDADA" alt="Top Languages" />
+<img height="180em"
+  src="https://github-readme-stats.vercel.app/api/top-langs/?username=YahirBecerrilG&layout=compact&langs_count=6&theme=radical&hide_border=false&border_color=C0392B&bg_color=0d0000&title_color=E74C3C&text_color=FFDADA&cache_seconds=1800"
+  alt="Top Languages" />
 </p>
 
 <p align="center">
-<img src="https://streak-stats.demolab.com?user=YahirBecerrilG&theme=radical&border=C0392B&background=0d0000&ring=E74C3C&fire=FF6B6B&currStreakLabel=E74C3C" alt="GitHub Streak" />
+<img src="https://streak-stats.demolab.com?user=YahirBecerrilG&theme=radical&border=C0392B&background=0d0000&ring=E74C3C&fire=FF6B6B&currStreakLabel=E74C3C&cache_seconds=1800"
+  alt="GitHub Streak" />
 </p>
 
 <br>
