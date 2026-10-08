@@ -23,22 +23,6 @@
 
 ---
 
-<!-- SPOTIFY CARD -->
-### 🎧 `Now Playing on Spotify` &bull; Soundtrack de Código
-
-<p align="center">
-<a href="https://open.spotify.com/track/2cGHpMbaiTBE8KYWk9LBOA" target="_blank">
-<img src="./spotify-card.svg" alt="Spotify Player Card" width="520" />
-</a>
-</p>
-
-<p align="center">
-<a href="https://open.spotify.com/track/2cGHpMbaiTBE8KYWk9LBOA" target="_blank">
-<img src="https://img.shields.io/badge/Spotify-Rock%20Your%20Body%20%E2%80%A2%20Black%20Eyed%20Peas-C0392B?style=for-the-badge&logo=spotify&logoColor=white" alt="Spotify Track" />
-</a>
-</p>
-
-<br>
 
 ---
 
