@@ -65,6 +65,7 @@
       .cs5 { animation: codeFade 3.8s 0.8s ease-in-out infinite; }
 
       text { font-family: 'Courier New', monospace; }
+      @media (prefers-reduced-motion: reduce) { * { animation: none !important } }
     </style>
   </defs>
 
@@ -148,16 +149,16 @@
 
   <!-- CODE SNIPPETS RIGHT -->
   <g font-size="9" fill="#C0392B" filter="url(#redglow)">
-    <text x="710" y="52"  class="fb cs3">async/await ...</text>
-    <text x="710" y="76"  class="fa cs2">SELECT * FROM</text>
-    <text x="710" y="100" class="fc cs4">docker run -d</text>
-    <text x="710" y="128" class="fb cs5">fn main() {}</text>
-    <text x="710" y="155" class="fa cs1">class Dev: pass</text>
-    <text x="710" y="180" class="fc cs2">#!/usr/bin/env</text>
+    <text x="774" y="52"  class="fb cs3">async/await ...</text>
+    <text x="774" y="76"  class="fa cs2">SELECT * FROM</text>
+    <text x="774" y="100" class="fc cs4">docker run -d</text>
+    <text x="774" y="128" class="fb cs5">fn main() {}</text>
+    <text x="774" y="155" class="fa cs1">class Dev: pass</text>
+    <text x="774" y="180" class="fc cs2">#!/usr/bin/env</text>
   </g>
 
   <!-- PIXEL MONITOR (left deco) -->
-  <g transform="translate(225,62)" opacity="0.75">
+  <g transform="translate(163,82)" opacity="0.75">
     <rect x="0"  y="0"  width="52" height="38" rx="3" fill="#1a0000" stroke="#C0392B" stroke-width="1.5"/>
     <rect x="3"  y="3"  width="46" height="30" fill="#080000"/>
     <rect x="6"  y="8"  width="28" height="2" fill="#E74C3C" opacity="0.9"/>
@@ -171,7 +172,7 @@
   </g>
 
   <!-- PIXEL PERSON (right deco) -->
-  <g transform="translate(628,95)" opacity="0.85" class="pchar">
+  <g transform="translate(700,89)" opacity="0.85" ><g class="pchar">
     <rect x="8"  y="0"  width="12" height="10" fill="#E74C3C"/>
     <rect x="10" y="3"  width="2"  height="2"  fill="#080000"/>
     <rect x="16" y="3"  width="2"  height="2"  fill="#080000"/>
@@ -187,6 +188,8 @@
     <rect x="14" y="33" width="7"  height="3"  fill="#1a0000"/>
   </g>
 
+  </g>
+
   <!-- MAIN TITLE -->
   <g class="title-group" filter="url(#softglow)">
     <text x="450" y="102" text-anchor="middle"
@@ -197,13 +200,13 @@
   <!-- SUBTITLE -->
   <text x="450" y="132" text-anchor="middle"
         font-family="'Courier New',monospace" font-size="14"
-        fill="#C0392B" letter-spacing="5" opacity="0.9">SOFTWARE DEVELOPER &amp; TECH CREATOR</text>
+        fill="#FF8278" letter-spacing="4" opacity="0.9">SOFTWARE DEVELOPER &amp; TECH CREATOR</text>
 
   <!-- BLINK CURSOR -->
-  <rect x="702" y="118" width="9" height="15" fill="#E74C3C" class="cursor" opacity="0.85"/>
+  <rect x="682" y="118" width="9" height="15" fill="#E74C3C" class="cursor" opacity="0.85"/>
 
   <!-- ICON ROW -->
-  <g transform="translate(355,152)" fill="#8B0000" opacity="0.75" font-family="'Courier New',monospace" font-size="13">
+  <g transform="translate(332,160)" fill="#E45850" opacity="0.95" font-family="'Courier New',monospace" font-size="13">
     <text x="0"   y="0">&lt;/&gt;</text>
     <text x="44"  y="0">{ }</text>
     <text x="88"  y="0">#!</text>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="50" viewBox="0 0 700 50">
+<title>Software Developer &amp; Tech Creator</title>
+<style>
+text{font:700 22px Consolas,monospace;fill:#e74c3c;text-anchor:middle}
+.line{opacity:0}
+.first{opacity:1}
+@media (prefers-reduced-motion: no-preference) {
+  .line{animation:type 16s steps(38,end) infinite}
+  @keyframes type{
+    0%{opacity:1;clip-path:inset(0 87% 0 0)}
+    12%,22%{opacity:1;clip-path:inset(0 0 0 0)}
+    24.99%{opacity:1;clip-path:inset(0 87% 0 0)}
+    25%,100%{opacity:0;clip-path:inset(0 100% 0 0)}
+  }
+}
+</style>
+<text x="350" y="33" class="line first" style="animation-delay:-18s">💻 Software Developer &amp; Tech Creator</text>
+<text x="350" y="33" class="line" style="animation-delay:-14s">⚡ Desarrollando soluciones digitales</text>
+<text x="350" y="33" class="line" style="animation-delay:-10s">🎸 Coding with Rock &amp; Dark Vibes</text>
+<text x="350" y="33" class="line" style="animation-delay:-6s">🚀 Siempre aprendiendo, siempre creando</text>
+</svg>
