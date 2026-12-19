@@ -2,5 +2,5 @@
 <title>Cita de programación</title>
 <rect x="1" y="1" width="898" height="105" rx="12" fill="#110609" stroke="#972f32" stroke-width="2"/>
 <g font-family="Segoe UI, Ubuntu, Arial, sans-serif">
-<text x="450" y="32" font-size="18" font-weight="400" fill="#ffe3db" text-anchor="middle">“The general tendency is to over-design the second system, using all the</text><text x="450" y="57" font-size="18" font-weight="400" fill="#ffe3db" text-anchor="middle">ideas and frills that were cautiously sidetracked on the first one.”</text><text x="450" y="87" font-size="16" font-weight="600" fill="#ff847b" text-anchor="middle">— Fred Brooks</text>
+<text x="450" y="32" font-size="18" font-weight="400" fill="#ffe3db" text-anchor="middle">“In my second year in graduate school, I took a computer course and that</text><text x="450" y="57" font-size="18" font-weight="400" fill="#ffe3db" text-anchor="middle">was like lightening striking.”</text><text x="450" y="87" font-size="16" font-weight="600" fill="#ff847b" text-anchor="middle">— Ted Nelson</text>
 </g></svg>
