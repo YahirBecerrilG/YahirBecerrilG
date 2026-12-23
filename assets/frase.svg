@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="107" viewBox="0 0 900 107" role="img">
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="82" viewBox="0 0 900 82" role="img">
 <title>Cita de programación</title>
-<rect x="1" y="1" width="898" height="105" rx="12" fill="#110609" stroke="#972f32" stroke-width="2"/>
+<rect x="1" y="1" width="898" height="80" rx="12" fill="#110609" stroke="#972f32" stroke-width="2"/>
 <g font-family="Segoe UI, Ubuntu, Arial, sans-serif">
-<text x="450" y="32" font-size="18" font-weight="400" fill="#ffe3db" text-anchor="middle">“When you feel the need to write a comment, first try to refactor the code</text><text x="450" y="57" font-size="18" font-weight="400" fill="#ffe3db" text-anchor="middle">so that any comment becomes superfluous.”</text><text x="450" y="87" font-size="16" font-weight="600" fill="#ff847b" text-anchor="middle">— Kent Beck</text>
+<text x="450" y="32" font-size="18" font-weight="400" fill="#ffe3db" text-anchor="middle">“Fancy algorithms are slow when n is small, and n is usually small.”</text><text x="450" y="62" font-size="16" font-weight="600" fill="#ff847b" text-anchor="middle">— Rob Pike</text>
 </g></svg>
