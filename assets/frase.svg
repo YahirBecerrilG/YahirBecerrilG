@@ -2,5 +2,5 @@
 <title>Cita de programación</title>
 <rect x="1" y="1" width="898" height="105" rx="12" fill="#110609" stroke="#972f32" stroke-width="2"/>
 <g font-family="Segoe UI, Ubuntu, Arial, sans-serif">
-<text x="450" y="32" font-size="18" font-weight="400" fill="#ffe3db" text-anchor="middle">“If you cannot explain a program to yourself, the chance of the computer</text><text x="450" y="57" font-size="18" font-weight="400" fill="#ffe3db" text-anchor="middle">getting it right is pretty small.”</text><text x="450" y="87" font-size="16" font-weight="600" fill="#ff847b" text-anchor="middle">— Bob Frankston</text>
+<text x="450" y="32" font-size="18" font-weight="400" fill="#ffe3db" text-anchor="middle">“Sometimes there is a silver bullet for boosting software engineering</text><text x="450" y="57" font-size="18" font-weight="400" fill="#ffe3db" text-anchor="middle">productivity. But you need to shoot the right person.”</text><text x="450" y="87" font-size="16" font-weight="600" fill="#ff847b" text-anchor="middle">— Michael Stal</text>
 </g></svg>
