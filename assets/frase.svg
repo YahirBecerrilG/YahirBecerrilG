@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="157" viewBox="0 0 900 157" role="img">
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="82" viewBox="0 0 900 82" role="img">
 <title>Cita de programación</title>
-<rect x="1" y="1" width="898" height="155" rx="12" fill="#110609" stroke="#972f32" stroke-width="2"/>
+<rect x="1" y="1" width="898" height="80" rx="12" fill="#110609" stroke="#972f32" stroke-width="2"/>
 <g font-family="Segoe UI, Ubuntu, Arial, sans-serif">
-<text x="450" y="32" font-size="18" font-weight="400" fill="#ffe3db" text-anchor="middle">“A team of highly competent programmers who are also highly territorial,</text><text x="450" y="57" font-size="18" font-weight="400" fill="#ffe3db" text-anchor="middle">egotistical politicians will fail while a team of equally competent</text><text x="450" y="82" font-size="18" font-weight="400" fill="#ffe3db" text-anchor="middle">programmers, who are also egoless, cooperative, team players will</text><text x="450" y="107" font-size="18" font-weight="400" fill="#ffe3db" text-anchor="middle">succeed.”</text><text x="450" y="137" font-size="16" font-weight="600" fill="#ff847b" text-anchor="middle">— Daniel T. Barry</text>
+<text x="450" y="32" font-size="18" font-weight="400" fill="#ffe3db" text-anchor="middle">“Unix is simple. It just takes a genius to understand its simplicity.”</text><text x="450" y="62" font-size="16" font-weight="600" fill="#ff847b" text-anchor="middle">— Dennis Ritchie</text>
 </g></svg>
