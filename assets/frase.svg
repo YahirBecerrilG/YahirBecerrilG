@@ -2,5 +2,5 @@
 <title>Cita de programación</title>
 <rect x="1" y="1" width="898" height="105" rx="12" fill="#110609" stroke="#972f32" stroke-width="2"/>
 <g font-family="Segoe UI, Ubuntu, Arial, sans-serif">
-<text x="450" y="32" font-size="18" font-weight="400" fill="#ffe3db" text-anchor="middle">“A lot of companies hire people to tell them what to do. We hire people to</text><text x="450" y="57" font-size="18" font-weight="400" fill="#ffe3db" text-anchor="middle">tell us what to do.”</text><text x="450" y="87" font-size="16" font-weight="600" fill="#ff847b" text-anchor="middle">— Steve Jobs</text>
+<text x="450" y="32" font-size="18" font-weight="400" fill="#ffe3db" text-anchor="middle">“A user interface should be so simple that a beginner in an emergency can</text><text x="450" y="57" font-size="18" font-weight="400" fill="#ffe3db" text-anchor="middle">understand it within 10 seconds.”</text><text x="450" y="87" font-size="16" font-weight="600" fill="#ff847b" text-anchor="middle">— Ted Nelson</text>
 </g></svg>
